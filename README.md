@@ -1,4 +1,3 @@
-# SCT_WD_3
 # Quiz App using JavaScript
 
 A quiz application featuring multiple categories, question limits, timers, and a beautiful glassmorphism UI.
